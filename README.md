@@ -42,3 +42,4 @@ RsyncDrop checks GitHub for a new release at launch and once a day, and only tel
 | Esc | Cancel |
 | ⌘1–9 | Pick destination |
 | ⌘D | Toggle delete originals |
+
